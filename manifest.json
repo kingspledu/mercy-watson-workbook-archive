@@ -5068,5 +5068,95 @@
     "bytes": 27067064,
     "sha256": "36e49917066319e451726d257bf7e637556ae22e390bc5ded58f127277337e5c",
     "archive": "book01-ch01-color-supplement.zip"
+  },
+  {
+    "file": "Publishing-PDF/mercy-b03-ch12-bw-publishing.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2674939,
+    "sha256": "492d1c6e24fc7018297ced5aaa52b504ce462fcd2e29ceef1bbae3f771c4a3be"
+  },
+  {
+    "file": "A4-Print-PDF/mercy-b03-ch12-bw-a4-flattened.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 25817629,
+    "sha256": "d6a7469a175731df227d12d3272ffb08154965848c75697a466bf8cd6ecf5e7c"
+  },
+  {
+    "file": "Canva-PPTX/mercy-b03-ch12-bw-canva-editable.pptx",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2181937,
+    "sha256": "08fa862a9bb4a06bd160d157b8a1c040ef2b5848b17492eaba71456f5b784a2e"
+  },
+  {
+    "file": "Canva-PNG-ZIP/mercy-b03-ch12-bw-canva-a4-pages.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 24922824,
+    "sha256": "bbac9185ec04c623760af5fb34da5a9c62b1f1db27da3952fb62842c75bf699e"
+  },
+  {
+    "file": "InDesign-Editable-ZIP/mercy-b03-ch12-bw-editable-package.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 4313048,
+    "sha256": "a4dd9c5489ddef064b92fce72159d80007cc187339c3ae2bc06d818d56d7a11c"
+  },
+  {
+    "file": "Publishing-PDF/mercy-b03-ch13-bw-publishing.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2764326,
+    "sha256": "490d7bfe1d1cace8ee94bc6f55e258c0c7b598c1d6619d40599be646e21e0e58"
+  },
+  {
+    "file": "A4-Print-PDF/mercy-b03-ch13-bw-a4-flattened.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 26539337,
+    "sha256": "0ce332a708f42d1aee8d827e96a112f9975a9b4b70b87e9f4efb0ddc2cb15ef0"
+  },
+  {
+    "file": "Canva-PPTX/mercy-b03-ch13-bw-canva-editable.pptx",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2252775,
+    "sha256": "094ab61910d8e9263dfd1250b9f78f8cf1bd5d2e5f193a15d230eff1a6fddfc7"
+  },
+  {
+    "file": "Canva-PNG-ZIP/mercy-b03-ch13-bw-canva-a4-pages.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 25660191,
+    "sha256": "35c57716939fb151edacd0409ae47cf7f3e12da12159e3e28c70851914a31f5f"
+  },
+  {
+    "file": "InDesign-Editable-ZIP/mercy-b03-ch13-bw-editable-package.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 4454537,
+    "sha256": "4729a5641a67540077e99c11ee4be3e09ef7eec3db9e681b9408aa67820d7f25"
+  },
+  {
+    "file": "Publishing-PDF/mercy-b03-ch16-bw-publishing.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2847025,
+    "sha256": "c5d9a098439cbd32f84b216dd95c5c8d6e3526c1db961ebe6074cb55d7d6ffa5"
+  },
+  {
+    "file": "A4-Print-PDF/mercy-b03-ch16-bw-a4-flattened.pdf",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 29437101,
+    "sha256": "f1a33e369a3104c2056581c30425a6056917fa27596e8bf93fcb7e8ec032ed25"
+  },
+  {
+    "file": "Canva-PPTX/mercy-b03-ch16-bw-canva-editable.pptx",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 2324349,
+    "sha256": "1f1463d90ac896d54be76f2919f71b3cdb29970f9891f0f656ef6375654fb77a"
+  },
+  {
+    "file": "Canva-PNG-ZIP/mercy-b03-ch16-bw-canva-a4-pages.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 28601028,
+    "sha256": "4b36c9a61b6b38e2f975ab817b9fbff430a823562ae4047293b02c0193dfa9af"
+  },
+  {
+    "file": "InDesign-Editable-ZIP/mercy-b03-ch16-bw-editable-package.zip",
+    "archive": "book03-black-and-white-supplement.zip",
+    "bytes": 4598178,
+    "sha256": "7541179ecb31b29fd6d0ecab797c7d2b36f0e34aa29d4eba2a958c12e61be655"
   }
 ]
