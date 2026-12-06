@@ -5062,5 +5062,11 @@
     "bytes": 11696821,
     "sha256": "016809a1d448db82c512dbc0748aa4ea972ac2e44b346b815f53a2ed24e75a4e",
     "archive": "mercy-workbooks-book-06-part-02.zip"
+  },
+  {
+    "file": "InDesign-Editable-ZIP/mercy-b01-ch01-color-editable-package.zip",
+    "bytes": 27067064,
+    "sha256": "36e49917066319e451726d257bf7e637556ae22e390bc5ded58f127277337e5c",
+    "archive": "book01-ch01-color-supplement.zip"
   }
 ]
