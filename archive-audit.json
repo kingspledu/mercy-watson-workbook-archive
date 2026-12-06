@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "files": 860,
+  "chapters": 86,
+  "editions": 2,
+  "formats": 5,
+  "files_by_book": {
+    "01": 120,
+    "02": 140,
+    "03": 160,
+    "04": 160,
+    "05": 150,
+    "06": 130
+  },
+  "referenced_archives": [
+    "book01-ch01-color-supplement.zip",
+    "book03-black-and-white-supplement.zip",
+    "mercy-workbooks-book-01-part-01.zip",
+    "mercy-workbooks-book-01-part-02.zip",
+    "mercy-workbooks-book-02-part-01.zip",
+    "mercy-workbooks-book-02-part-02.zip",
+    "mercy-workbooks-book-02-part-03.zip",
+    "mercy-workbooks-book-03-part-01.zip",
+    "mercy-workbooks-book-03-part-02.zip",
+    "mercy-workbooks-book-03-part-03.zip",
+    "mercy-workbooks-book-04-part-01.zip",
+    "mercy-workbooks-book-04-part-02.zip",
+    "mercy-workbooks-book-04-part-03.zip",
+    "mercy-workbooks-book-05-part-01.zip",
+    "mercy-workbooks-book-05-part-02.zip",
+    "mercy-workbooks-book-05-part-03.zip",
+    "mercy-workbooks-book-06-part-01.zip",
+    "mercy-workbooks-book-06-part-02.zip"
+  ],
+  "checks_completed": [
+    "manifest coverage",
+    "release inventory reconciliation",
+    "example private builder inspection"
+  ],
+  "not_rerun": [
+    "all chapter builds",
+    "all release file hashes",
+    "physical A4 print",
+    "all Canva/InDesign imports"
+  ]
+}
