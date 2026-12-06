@@ -6,4 +6,4 @@
 
 현재 목록에는 최종 모음 폴더의 실제 파일을 포함한다. 3권 12·13·16장 흑백판과 1권 1장 컬러 InDesign ZIP은 모음에 없다.
 
-GitHub Pages 배포 시 다운로드 링크를 별도 저장 위치로 연결해야 한다. 현재 링크는 로컬 모음 폴더를 가리킨다.
+GitHub Release의 ZIP을 같은 모음 폴더에 풀면 파일 종류별 구조가 복원된다. manifest.json의 file, bytes, sha256 필드로 파일을 대조한다. 카탈로그를 재생성하려면 이 저장소를 workbook-pages 폴더에 두고, 옆의 output/Mercy-Watson-Workbooks-Books-01-06에 복원한 파일을 둔다. build_catalog.py를 실행한 뒤 package_release.py를 실행하면 권별 ZIP이 만들어진다.
